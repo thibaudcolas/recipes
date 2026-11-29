@@ -246,7 +246,7 @@ For 16 standard-size cannelés:
 - 2 whole eggs
 - 2 egg yolks
 - 50g butter (salted or unsalted)
-- 10g extra butter to butter the moulds - the more you put the easier it is to take out the cannelés
+- 10g extra butter to butter the moulds (20g for metal moulds)
 - Half vanilla bean, or 2 teaspoons vanilla extract
 - 1-2 table spoons rhum
 - (1 teaspoon of salt – not really needed if you go salted butter)
