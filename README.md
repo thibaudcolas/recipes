@@ -240,28 +240,29 @@ Peut se servir sur un lit de coulis framboise, abricot, caramel, sans lit...
 ```
 For 16 standard-size cannelés:
 
-- 50 cl milk
-- 2 whole eggs
-- 2 egg yolks
-- 1/2 vanilla bean
-- 1-2 spoons of rhum
+- 500ml cow milk
 - 100g wheat flour (wholemeal flour works as well)
 - 250g granulated sugar
-- 50g butter (I have a preference for salted butter)
-- 10g butter to butter the moulds - the more you put the easier it is to take out the cannelés
-- (a bit of salt – not really needed if you go salted butter)
+- 2 whole eggs
+- 2 egg yolks
+- 50g butter (salted or unsalted)
+- 10g extra butter to butter the moulds - the more you put the easier it is to take out the cannelés
+- Half vanilla bean, or 2 teaspoons vanilla extract
+- 1-2 table spoons rhum
+- (1 teaspoon of salt – not really needed if you go salted butter)
 ```
 
 - Extract vanilla from the half bean
+- Melt the butter
 - Put milk to boil, adding the vanilla & bean, and molten butter
-- In the meantime, mix flour and sugar in a bowl
+- In the meantime, mix flour and sugar in a large bowl
 - Then add the eggs & egg yolks, and mix further
 - Pour the boiling milk + butter, and mix even more
 - Let the mixture cool
 - Add the rhum
 - Put to cool further in the fridge, for 1h
 - Now is a good time to remove the vanilla bean from the mixture
-- Preheat oven to 220ºC (for silicon moulds – 240ºC for metal moulds)
+- Preheat oven to 220ºC for silicon moulds / 240ºC for metal moulds
 - Cook for 20 minutes (for silicon moulds, 12 minutes for metal)
 - Then lower tempearature to 180ºC, and cook for 1h
 - Remove from the oven, leave to rest for 3-5mins, then extract from moulds while warm
